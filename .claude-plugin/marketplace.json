@@ -1,0 +1,11 @@
+{
+  "name": "growth-path-planning",
+  "owner": { "name": "sche1" },
+  "plugins": [
+    {
+      "name": "growth-path-planning",
+      "source": "./",
+      "description": "成长路径规划 skill：模糊愿望 → 硬技能+心法双轨原子 → 依赖关系图 → 分阶段攻坚顺序。"
+    }
+  ]
+}

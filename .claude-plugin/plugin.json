@@ -1,0 +1,5 @@
+{
+  "name": "growth-path-planning",
+  "version": "0.1.0",
+  "description": "把模糊的成长愿望拆成硬技能+心法双轨原子、建依赖关系图、按依赖与高杠杆排出分阶段攻坚顺序的 Claude Code skill。只产规划，不执行学习、不做进度追踪。"
+}
