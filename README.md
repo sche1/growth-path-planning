@@ -1,6 +1,8 @@
 # 成长路径规划 · growth-path-planning
 
-把"我想学很多东西 / 想成为什么 / 想到达什么方向"的模糊一坨，变成一张**有依赖关系、有先后顺序、有高杠杆优先级**的攻坚地图。一个 Claude Code skill。
+把"我想学很多东西 / 想成为什么 / 想到达什么方向"的模糊一坨——**尤其是同时背着几条看起来分散的线**（DJ + 炒股 + 玩具 + 数学很正常）——变成一张**揭示跨线共底层、有先后依赖、有高杠杆优先级**的攻坚地图。一个 Claude Code skill。
+
+> 核心卖点：人是复杂的，表面分散的多条线在底层往往共享同一批原子（特别是心法）。本 skill 把这些线拼成一张共底层 DAG，让那些"被多条线同时依赖的底层节点"自然浮成最高 ROI 攻坚点——**投一次，多条线一起前进**。
 
 > **English TL;DR** — A Claude Code skill that turns a vague "I want to learn/become X" brain-dump into atomic hard-skills + mindset units, builds a dependency graph, and outputs a topologically-ordered, high-leverage-first roadmap. Optional independent red-team review. It only produces the plan — it does not execute learning or track progress.
 
